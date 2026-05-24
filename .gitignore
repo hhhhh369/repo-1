@@ -67,3 +67,8 @@ plugins/go-cqhttp/data/
 plugins/go-cqhttp/device.json
 plugins/go-cqhttp/session.token
 static/images/*
+
+# Build artifacts
+.pnpm-store
+dist
+target
